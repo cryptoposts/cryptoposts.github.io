@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Does RugCheck Work for Solana Tokens? | Crypto Bulletin</title>
+<meta name="description" content="How RugCheck reads Solana mint controls, holder accounts, and liquidity to flag rug-pull risk before you trade.">
+<link rel="canonical" href="https://cryptoposts.github.io/how-does-rugcheck-work-for-solana-tokens/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#efe7d8">
+<meta name="author" content="Crypto Bulletin Newsroom"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Bulletin">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="How Does RugCheck Work for Solana Tokens?">
+<meta property="og:description" content="How RugCheck reads Solana mint controls, holder accounts, and liquidity to flag rug-pull risk before you trade.">
+<meta property="og:url" content="https://cryptoposts.github.io/how-does-rugcheck-work-for-solana-tokens/">
+<meta property="og:image" content="https://cryptoposts.github.io/assets/covers/how-does-rugcheck-work-for-solana-tokens-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How Does RugCheck Work for Solana Tokens?"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How Does RugCheck Work for Solana Tokens?">
+<meta name="twitter:description" content="How RugCheck reads Solana mint controls, holder accounts, and liquidity to flag rug-pull risk before you trade.">
+<meta property="article:published_time" content="2026-12-05T10:54:46+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@700&amp;family=Archivo:wght@400;500;600;700&amp;family=Martian+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/s5d92360a7a.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Crypto Bulletin" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://cryptoposts.github.io/how-does-rugcheck-work-for-solana-tokens/#webpage",
+      "url": "https://cryptoposts.github.io/how-does-rugcheck-work-for-solana-tokens/",
+      "name": "How Does RugCheck Work for Solana Tokens? | Crypto Bulletin",
+      "isPartOf": {
+        "@id": "https://cryptoposts.github.io/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cryptoposts.github.io/how-does-rugcheck-work-for-solana-tokens/#article",
+      "headline": "How Does RugCheck Work for Solana Tokens?",
+      "isAccessibleForFree": true,
+      "description": "How RugCheck reads Solana mint controls, holder accounts, and liquidity to flag rug-pull risk before you trade.",
+      "datePublished": "2026-12-05T10:54:46+00:00",
+      "dateModified": "2026-12-05T10:54:46+00:00",
+      "url": "https://cryptoposts.github.io/how-does-rugcheck-work-for-solana-tokens/",
+      "mainEntityOfPage": {
+        "@id": "https://cryptoposts.github.io/how-does-rugcheck-work-for-solana-tokens/#webpage"
+      },
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://cryptoposts.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://cryptoposts.github.io/#org"
+      },
+      "wordCount": 485,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoposts.github.io/assets/covers/how-does-rugcheck-work-for-solana-tokens-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoposts.github.io/assets/covers/how-does-rugcheck-work-for-solana-tokens-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoposts.github.io/assets/covers/how-does-rugcheck-work-for-solana-tokens-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cryptoposts.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "How Does RugCheck Work for Solana Tokens?",
+          "item": "https://cryptoposts.github.io/how-does-rugcheck-work-for-solana-tokens/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://cryptoposts.github.io/#org",
+      "name": "Crypto Bulletin",
+      "url": "https://cryptoposts.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cryptoposts.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cryptoposts.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://cryptoposts.github.io/how-we-report/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cryptoposts.github.io/#website",
+      "name": "Crypto Bulletin",
+      "url": "https://cryptoposts.github.io/",
+      "publisher": {
+        "@id": "https://cryptoposts.github.io/#org"
+      },
+      "inLanguage": "en",
+      "description": "Crypto Bulletin reports crypto news on bitcoin, ethereum, stablecoins, exchanges, DeFi protocols, regulation, security incidents and market structure."
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="sd794769" href="#main">Skip to content</a>
+<header class="sf1ab4e1">
+  <div class="s5bef61c s1602ab7">
+    <a class="scb4f937" href="/">Crypto Bulletin</a>
+    <p class="s0c37cdb">Markets, protocols and policy news</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s5bef61c s23594af">
+  <header class="scfe3aad">
+    <div class="s437d65a s56cd2e1">
+      <time datetime="2026-12-05T10:54:46+00:00">2026-12-05 10:54 UTC</time>
+      <span>ID af4d76</span>
+    </div>
+    <h1 class="scc79eb1">How Does RugCheck Work for Solana Tokens?</h1>
+<p class="s60efbe6">How RugCheck reads Solana mint controls, holder accounts, and liquidity to flag rug-pull risk before you trade.</p>    <p class="s21459b6">
+      <span>Crypto Bulletin Newsroom</span>
+      <time datetime="2026-12-05T10:54:46+00:00">Dec 5, 2026 · 10:54 UTC</time>
+      <span>3 min read</span>
+    </p>
+  </header>
+  <figure class="s6d3e639">
+    <img fetchpriority="high" class="sdb26679" src="/assets/covers/how-does-rugcheck-work-for-solana-tokens.jpg" alt="How Does RugCheck Work for Solana Tokens?" width="1200" height="630">
+  </figure>
+  <div class="s54ad7da">
+    <div class="s94a50d1"><p>RugCheck assesses a Solana token for rug-pull risk by reading on-chain mint controls, holder concentration, and liquidity, then presenting what it finds as a report with a combined score. It is not a guarantee; it is a map to the data.</p>
+<p>The scanner gathers three kinds of data. Enter a mint address at <a href="https://rugcheck.cc" rel="noopener">rugcheck.cc</a> and the returned report groups topHolders, markets, lockers, and individual risks in one view. Each group tracks to an on-chain account.</p>
+<p>The first check is the mint account. Solana's RPC returns decoded SPL token data with jsonParsed encoding, exposing the authorities controlling it. A Freeze authority can freeze any account; a frozen account needs thawing before its tokens can transfer into a sale. If the team holds it, selling can be paused. A Mint authority can mint more supply. The report lists these as individual risks.</p>
+<p>Holder data comes from getTokenLargestAccounts, which returns up to 20 largest token accounts for a mint. The scanner uses that sample to measure concentration. The percentage alone is not the risk; the owner is. A top account held by a liquidity pool is normal custody; a top account held by one wallet that also controls a market position is the shape of an exit.</p>
+<p>Liquidity status and locker records cover the withdrawal side. An unlocked pool can have its tokens pulled after the price runs. If the same wallets that dominate the holder list also control the unlocked liquidity, the report combines those into a higher risk case.</p>
+<p>Each evidence category exposes a different failure: mint controls can inflate or pause, holder concentration can concentrate exit power, open liquidity makes withdrawal possible. Trace any warning back to the account, pool, or authority that produced it, and the score becomes a set of facts.</p>
+<p>That is the step the scanner exists for. Run the same check before a trade, and use the raw RPC data to confirm what the report shows.</p>
+<h2>Following a risk back to the chain</h2>
+<h3>How can I investigate related holder wallets?</h3>
+<p>Check the owner field of each topHolders address. A pool or exchange custody account is not free supply; several accounts under one signer are one holder.</p>
+<h3>How do Token-2022 extensions affect token research?</h3>
+<p>Token-2022 mints add fields classic SPL does not have, such as transfer fees or a permanent delegate. Treat them as part of the mint control picture: they can move value without an authority change.</p>
+<h3>How can I monitor later authority changes?</h3>
+<p>Re-read the mint account before each trade, because a report is a snapshot. The RPC call that returns jsonParsed data shows whether freeze authority or mint authority is currently set; a revoked authority is null. A scan cannot promise the next transaction will not reset it.</p>
+<h3>How can developers retrieve reports through the API?</h3>
+<p>The Token Report endpoint returns the same report in JSON, with topHolders, markets, lockers, and individual risks. Its documentation describes the response fields.</p></div>
+    <aside class="sc4172d4" aria-labelledby="related-heading">
+      <h2 id="related-heading" class="s89c2cfa">Related stories</h2>
+      <ul class="s16b0708">
+        <li><a href="/does-hiding-a-token-in-metamask-stop-it-from-appearing-in-matcha-swap/">Does Hiding a Token in MetaMask Stop It From Appearing in Matcha Swap?</a></li>
+        <li><a href="/are-third-party-bridges-riskier-than-official-bridges-for-l2-exits/">Are third-party bridges riskier than official bridges for L2 exits?</a></li>
+        <li><a href="/fermi-swap-vs-bebop-what-shapes-developer-integration/">Fermi Swap vs Bebop: What Shapes Developer Integration</a></li>
+        <li><a href="/what-total-value-locked-means-in-defi/">What total value locked means in DeFi</a></li>
+      </ul>
+    </aside>
+  </div>
+</article>
+</main>
+
+<footer class="s0f2b00f">
+  <div class="s5bef61c s4e9b9eb">
+    <p class="sf3cea06">Crypto Bulletin</p>
+    <nav class="s772067a" aria-label="Site">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about/">About us</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/archive/">Archive</a></li>
+        <li><a href="/how-we-report/">How we report</a></li>
+      </ul>
+    </nav>
+    <p class="sd83c529">Reporting and analysis — not a recommendation to buy or sell.</p>
+    <p class="s46649e8">© 2026 Crypto Bulletin</p>
+  </div>
+</footer>
+</body>
+</html>

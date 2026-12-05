@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to revoke QuickSwap token approvals | Crypto Bulletin</title>
+<meta name="description" content="How to revoke QuickSwap token approvals: identify the spender, call approve(spender, 0), and confirm allowance reads zero.">
+<link rel="canonical" href="https://cryptoposts.github.io/allowance-vs-balance-revoke-quickswap-token-approvals/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#efe7d8">
+<meta name="author" content="Crypto Bulletin Newsroom"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Crypto Bulletin">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Allowance vs balance: revoke QuickSwap token approvals">
+<meta property="og:description" content="How to revoke QuickSwap token approvals: identify the spender, call approve(spender, 0), and confirm allowance reads zero.">
+<meta property="og:url" content="https://cryptoposts.github.io/allowance-vs-balance-revoke-quickswap-token-approvals/">
+<meta property="og:image" content="https://cryptoposts.github.io/assets/covers/allowance-vs-balance-revoke-quickswap-token-approvals-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Allowance vs balance: revoke QuickSwap token approvals"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Allowance vs balance: revoke QuickSwap token approvals">
+<meta name="twitter:description" content="How to revoke QuickSwap token approvals: identify the spender, call approve(spender, 0), and confirm allowance reads zero.">
+<meta property="article:published_time" content="2026-12-05T15:20:49+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@700&amp;family=Archivo:wght@400;500;600;700&amp;family=Martian+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/s5d92360a7a.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Crypto Bulletin" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://cryptoposts.github.io/allowance-vs-balance-revoke-quickswap-token-approvals/#webpage",
+      "url": "https://cryptoposts.github.io/allowance-vs-balance-revoke-quickswap-token-approvals/",
+      "name": "How to revoke QuickSwap token approvals | Crypto Bulletin",
+      "isPartOf": {
+        "@id": "https://cryptoposts.github.io/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://cryptoposts.github.io/allowance-vs-balance-revoke-quickswap-token-approvals/#article",
+      "headline": "Allowance vs balance: revoke QuickSwap token approvals",
+      "isAccessibleForFree": true,
+      "description": "How to revoke QuickSwap token approvals: identify the spender, call approve(spender, 0), and confirm allowance reads zero.",
+      "datePublished": "2026-12-05T15:20:49+00:00",
+      "dateModified": "2026-12-05T15:20:49+00:00",
+      "url": "https://cryptoposts.github.io/allowance-vs-balance-revoke-quickswap-token-approvals/",
+      "mainEntityOfPage": {
+        "@id": "https://cryptoposts.github.io/allowance-vs-balance-revoke-quickswap-token-approvals/#webpage"
+      },
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://cryptoposts.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://cryptoposts.github.io/#org"
+      },
+      "wordCount": 494,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoposts.github.io/assets/covers/allowance-vs-balance-revoke-quickswap-token-approvals-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoposts.github.io/assets/covers/allowance-vs-balance-revoke-quickswap-token-approvals-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://cryptoposts.github.io/assets/covers/allowance-vs-balance-revoke-quickswap-token-approvals-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cryptoposts.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Allowance vs balance: revoke QuickSwap token approvals",
+          "item": "https://cryptoposts.github.io/allowance-vs-balance-revoke-quickswap-token-approvals/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://cryptoposts.github.io/#org",
+      "name": "Crypto Bulletin",
+      "url": "https://cryptoposts.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cryptoposts.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://cryptoposts.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://cryptoposts.github.io/how-we-report/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cryptoposts.github.io/#website",
+      "name": "Crypto Bulletin",
+      "url": "https://cryptoposts.github.io/",
+      "publisher": {
+        "@id": "https://cryptoposts.github.io/#org"
+      },
+      "inLanguage": "en",
+      "description": "Crypto Bulletin reports crypto news on bitcoin, ethereum, stablecoins, exchanges, DeFi protocols, regulation, security incidents and market structure."
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="sd794769" href="#main">Skip to content</a>
+<header class="sf1ab4e1">
+  <div class="s5bef61c s1602ab7">
+    <a class="scb4f937" href="/">Crypto Bulletin</a>
+    <p class="s0c37cdb">Markets, protocols and policy news</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s5bef61c s23594af">
+  <header class="scfe3aad">
+    <div class="s437d65a s56cd2e1">
+      <time datetime="2026-12-05T15:20:49+00:00">2026-12-05 15:20 UTC</time>
+      <span>ID cb98ab</span>
+    </div>
+    <h1 class="scc79eb1">Allowance vs balance: revoke QuickSwap token approvals</h1>
+<p class="s60efbe6">How to revoke QuickSwap token approvals: identify the spender, call approve(spender, 0), and confirm allowance reads zero.</p>    <p class="s21459b6">
+      <span>Crypto Bulletin Newsroom</span>
+      <time datetime="2026-12-05T15:20:49+00:00">Dec 5, 2026 · 15:20 UTC</time>
+      <span>3 min read</span>
+    </p>
+  </header>
+  <figure class="s6d3e639">
+    <img fetchpriority="high" class="sdb26679" src="/assets/covers/allowance-vs-balance-revoke-quickswap-token-approvals.jpg" alt="Allowance vs balance: revoke QuickSwap token approvals" width="1200" height="630">
+  </figure>
+  <div class="s54ad7da">
+    <div class="s94a50d1"><p>Revoke a QuickSwap token approval by setting the ERC-20 allowance for the QuickSwap spender to zero. Match the documented spender on <a href="https://quickswap.dev" rel="noopener">quickswap fees</a> before calling the token contract. The task is done when allowance(owner, spender) reads 0.</p>
+<p>An approval follows the token contract, not the balance. approve(spender, amount) gives a spender an allowance that stays on the contract until changed, and allowance(owner, spender) returns the remaining amount. A wallet can hold no tokens and still leave stale spending authorization for deposits that arrive later. Prioritize allowance over balance; a revoked allowance removes the old access, and a limited allowance can be set again when needed.</p>
+<p>You need the wallet that granted the approval, a signer for that wallet, and native gas on the network where the token contract lives. A chain mismatch is the usual breakdown: a Polygon approval is not revoked by a transaction on another network.</p>
+<p>Use the standard ERC-20 workflow:</p>
+<ol>
+<li>Identify the chain, token contract, and QuickSwap spender from the original approval. For a known deployment, use the registry on quickswap fees as the address source; an approval dashboard or explorer works for discovery. Verify spender labels independently before signing.</li>
+<li>Read the current state with allowance(owner, spender) on the token contract. PolygonScan exposes the read method on verified contracts; the result should show the amount still approved.</li>
+<li>Submit the revocation through the token’s verified contract interface by calling approve(spender, 0) from the owner wallet. Use the exact spender and token contract address you identified.</li>
+<li>Wait for confirmation, then read allowance(owner, spender) again. A returned value of 0 confirms the old authorization is gone; repeat for each token, spender, and network combination that had an approval.</li>
+</ol>
+<h2>Revocation failures, batching, Permit2, and permit signatures</h2>
+<h3>Why did my revocation transaction fail?</h3>
+<p>The usual causes are caller and gas. An ERC-20 approve call sets allowance for the caller’s tokens, so the signing wallet must be the account that created the approval. The transaction also needs native gas on the network of the token contract; sending it on the wrong chain changes nothing.</p>
+<h3>Can I batch-revoke approvals?</h3>
+<p>Each token contract stores its own allowance, so no single approve call revokes them all. An approval dashboard can list the stale ones; each revocation is a separate transaction, or a multicall wallet can submit several if the contracts and network support it.</p>
+<h3>How do I revoke Permit2 permissions?</h3>
+<p>Permit2 is a separate allowance layer with its own contract, and approve(spender, 0) on the token does not touch it. Set the Permit2 allowance for that token and spender to amount 0 and expiration 0 through the Permit2 contract’s approve method, then confirm on Permit2.</p>
+<h3>Can unused permit signatures survive revocation?</h3>
+<p>Yes. A signed ERC-20 permit can set a new allowance before its deadline, so clearing the current allowance does not erase the signature. To invalidate a permit that uses a nonce, consume or invalidate that nonce on the token contract; expiration also limits how long the signature stays usable.</p></div>
+    <aside class="sc4172d4" aria-labelledby="related-heading">
+      <h2 id="related-heading" class="s89c2cfa">Related stories</h2>
+      <ul class="s16b0708">
+        <li><a href="/how-does-rugcheck-work-for-solana-tokens/">How Does RugCheck Work for Solana Tokens?</a></li>
+        <li><a href="/does-hiding-a-token-in-metamask-stop-it-from-appearing-in-matcha-swap/">Does Hiding a Token in MetaMask Stop It From Appearing in Matcha Swap?</a></li>
+        <li><a href="/are-third-party-bridges-riskier-than-official-bridges-for-l2-exits/">Are third-party bridges riskier than official bridges for L2 exits?</a></li>
+        <li><a href="/fermi-swap-vs-bebop-what-shapes-developer-integration/">Fermi Swap vs Bebop: What Shapes Developer Integration</a></li>
+      </ul>
+    </aside>
+  </div>
+</article>
+</main>
+
+<footer class="s0f2b00f">
+  <div class="s5bef61c s4e9b9eb">
+    <p class="sf3cea06">Crypto Bulletin</p>
+    <nav class="s772067a" aria-label="Site">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about/">About us</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/archive/">Archive</a></li>
+        <li><a href="/how-we-report/">How we report</a></li>
+      </ul>
+    </nav>
+    <p class="sd83c529">Reporting and analysis — not a recommendation to buy or sell.</p>
+    <p class="s46649e8">© 2026 Crypto Bulletin</p>
+  </div>
+</footer>
+</body>
+</html>
